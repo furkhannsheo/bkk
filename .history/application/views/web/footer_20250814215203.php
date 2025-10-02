@@ -1,0 +1,22 @@
+
+
+					<!-- Footer -->
+					<div class="footer text-muted text-center">
+						&copy; 2025. <a href="">Aplikasi BKK
+						</a>
+					</div>
+
+				</div>
+				<!-- /content area -->
+
+			</div>
+			<!-- /main content -->
+
+		</div>
+		<!-- /page content -->
+
+	</div>
+	<!-- /page container -->
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<?php
+$ceks = $this->session->userdata('bkk@Bkk2025'); ?>
+<!-- Page content of course! -->
+ 
+<section id="home" class="home">
+                <div class="overlay">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-sm-12 ">
+                                <div class="main_home_slider text-center">
+                                    <div class="single_home_slider">
+                                        <div class="main_home wow fadeInUp" data-wow-duration="700ms">
+                                            <h1>WELCOME TO BKK</h1>
+                                            <p>SMK KRIAN 1 SIDOARJO</p>
+                                            <div class="home_btn">
+                                                <p class="lead">
+												<?php
+												if ($ceks) {?>
+													<br>
+												<?php
+												}else{ ?>
+													<a href="web/login" class="btn btn-outline-inverse btn-lg">Masuk</a>
+												<?php
+												} ?>
+											</p>
+											
+											<!-- <?php
+											if (!$ceks) {?>
+											<?php
+											} ?> -->
+                                            </div>
+
+                                        </div>
+                                    </div>                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>

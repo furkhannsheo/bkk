@@ -1,0 +1,30 @@
+<?php
+$ceks = $this->session->userdata('bkk@Bkk2025'); ?>
+<!-- Page content of course! -->
+<main class="bs-docs-masthead" id="content" role="main" style="margin-left:-20px;margin-right:-20px;margin-top:-60px;">
+ <div class="container">
+	 <center>
+		 <img src="foto/logo.png" alt="Logo" class="img-circle" height="176" width="176">
+	 </center>
+	 <p class="lead">
+		 Selamat Datang di Sistem Informasi Bursa Kerja Khusus
+		 SMK KRIAN 1 SIDOARJO. Sistem informasi yang digunakan
+		 untuk mengelola praktik kerja industri mulai dari persiapan, pelaksana dan evaluasi
+	 </p>
+	 <p class="lead">
+		 <?php
+		 if ($ceks) {?>
+			<br>
+		<?php
+		 }else{ ?>
+			 <a href="web/login" class="btn btn-outline-inverse btn-lg">Masuk</a>
+		<?php
+		 } ?>
+	 </p>
+	 
+	 <!-- <?php
+	 if (!$ceks) {?>
+	 <?php
+ 	 } ?> -->
+ </div>
+</main>
